@@ -2,26 +2,23 @@
 templateKey: blog-post
 title: Lorem Ipsum Is Simply Dummy Text
 date: 2024-03-30T15:39:18.616Z
-featuredimage: /img/Holographic-Liquid-1.jpg
+featuredimage: /img/kemenkes.png
 categories:
   - blog
 tags:
   - blog
-description: Lorem Ipsum is simply dummy text of the printing and typesetting
-  industry. Lorem Ipsum has been the industry's standard dummy text ever since
-  the 1500s, when an unknown printer took a galley of type and scrambled it to
-  make a type specimen book.
+description: Blog RSUP Dr. Sitanala menyajikan informasi kesehatan terpercaya, edukasi medis, serta publikasi kegiatan rumah sakit. Konten disusun oleh tenaga profesional untuk membantu masyarakat memahami layanan kesehatan, pencegahan penyakit, dan upaya menjaga kualitas hidup yang lebih sehat secara berkelanjutan dan mudah dipahami.
 ---
-## Lorem Ipsum 
+## Profil RSUP Dr. Sitanala
 
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+RSUP Dr. Sitanala merupakan Rumah Sakit Umum Pusat yang berlokasi di Kota Tangerang dan berada di bawah naungan Kementerian Kesehatan Republik Indonesia. Rumah sakit ini berperan sebagai fasilitas pelayanan kesehatan rujukan yang memberikan layanan medis komprehensif, bermutu, dan berorientasi pada keselamatan pasien.
 
-## Simply Dummy Text
+## Layanan Kesehatan Unggulan
 
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+RSUP Dr. Sitanala menyediakan berbagai layanan kesehatan, mulai dari rawat jalan, rawat inap, instalasi gawat darurat, hingga pelayanan poli spesialis. Seluruh layanan didukung oleh tenaga medis profesional serta fasilitas penunjang medis seperti laboratorium, radiologi, dan farmasi untuk menunjang proses diagnosis dan pengobatan.
 
 
 
-## Typesetting
+## Layanan Kesehatan Unggulan
 
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+RSUP Dr. Sitanala menyediakan berbagai layanan kesehatan, mulai dari rawat jalan, rawat inap, instalasi gawat darurat, hingga pelayanan poli spesialis. Seluruh layanan didukung oleh tenaga medis profesional serta fasilitas penunjang medis seperti laboratorium, radiologi, dan farmasi untuk menunjang proses diagnosis dan pengobatan.

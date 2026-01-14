@@ -1,9 +1,10 @@
 module.exports = {
   siteMetadata: {
-    title: `Holo - Gatsby Starter`,
+    title: `Selamat Datang di RSUP Dr. Sitanala Tangerang`,
     description: `Holo is a visually striking and highly customizable open source theme built on the powerful Gatsby framework and integrated with the versatile Decap CMS`,
     siteUrl: "https://holo-theme.netlify.app/",
-    author: `Travis Lord <hi@travislord.xyz>`,
+    author: `Ayu Wandira`,
+    keywords: "simply",
   },
   plugins: [
     `gatsby-plugin-image`,
@@ -79,13 +80,13 @@ module.exports = {
     {
       resolve: `gatsby-plugin-manifest`,
       options: {
-        name: `Holo - Gatsby Starter Theme`,
-        short_name: `Holo`,
+        name: `RSUP Sitanala`,
+        short_name: `RSUP`,
         start_url: `/`,
         background_color: `#ebebfa`,
         theme_color: `#ebebfa`,
         display: `standalone`,
-        icon: `src/images/3D-liquid-abstract-5.webp`, // This path is relative to the root of the site.
+        icon: `src/images/kemenkes.png`, // This path is relative to the root of the site.
       },
     },
     {

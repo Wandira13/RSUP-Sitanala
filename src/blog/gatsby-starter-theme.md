@@ -1,23 +1,50 @@
----
+<!-- ---
 templateKey: blog-post
-title: Minimalist Gatsby Starter Theme
+title: Contoh Artikel Blog Gatsby
 date: 2024-03-30T18:18:16.118Z
-featuredimage: /img/holographic-background.webp
+# featuredimage: /img/holographic-background.webp
 categories:
   - Gatsby
-description: >-
-  Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.
+description: >
+  Contoh artikel blog menggunakan Gatsby dengan dua gambar transparan -->
 ---
-## Lorem Ipsum 
 
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+## Pendahuluan
 
-## Simply Dummy Text
+Ini adalah contoh artikel blog di Gatsby.  
+Pada artikel ini kita menampilkan **dua gambar dengan background transparan**.
 
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+---
 
+## Contoh Gambar Tanpa Background
 
+<div style="display:flex; gap:24px; align-items:center; justify-content:center; margin:30px 0;">
+  <img src="/images/rawatjalan.png" alt="Foto transparan 1" style="width:220px;" />
+  <img src="/img/foto2.png" alt="Foto transparan 2" style="width:220px;" />
+</div>
 
-## Typesetting
+Gambar di atas menggunakan format **PNG / WEBP transparan**,  
+sehingga background mengikuti tampilan website.
 
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+---
+
+## Kenapa Background Bisa Hilang?
+
+Background tidak dihapus oleh Gatsby, tapi:
+- File gambar **sudah transparan**
+- Format **PNG atau WEBP**
+- Dipanggil langsung di Markdown
+
+---
+
+## Penutup
+
+Dengan cara ini, kamu bisa menampilkan:
+- Logo
+- Ilustrasi
+- Foto objek
+
+tanpa background dan tampil rapi di blog Gatsby.
+
+---
+
