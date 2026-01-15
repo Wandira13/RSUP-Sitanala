@@ -92,7 +92,7 @@ const Footer = () => {
               rel="noreferrer"
               className="inline-block text-sm text-white bg-[#0288d1] px-4 py-2 rounded-lg hover:bg-[#0277bd] transition"
             >
-              📍 Petunjuk Arah
+              📍 Klik Disini Maps Lokasi Rsup Dr. Sitanala Tangerang
             </a>
           </div>
 
